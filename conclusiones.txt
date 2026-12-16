@@ -1,0 +1,35 @@
+CONCLUSIONES | PRUEBA TÉCNICA QA
+================================
+Alcance: E2E opción 2 y APIs opción 3, implementadas en Cypress.
+
+Hallazgos de implementación y revisión estática
+- Se estructuró un flujo E2E que valida la autenticación, contenido y cantidades
+  del carrito, datos del comprador, resumen y mensaje de confirmación de compra.
+- El uso de atributos data-test evita depender de estilos visuales de la página.
+- La suite REST implementa el ciclo de vida de un usuario de prueba. Compara
+  los datos persistidos antes y después de actualizar y verifica la eliminación
+  mediante una consulta adicional con código esperado 404.
+- Las peticiones utilizan datos sintéticos únicos y registran entrada y salida
+  antes de efectuar las aserciones, para facilitar el diagnóstico de defectos.
+- Se configuró evidencia automática en XML, JSON y capturas de pantalla.
+- La API pública es compartida y puede presentar indisponibilidad o variaciones;
+  las aserciones no se omiten ante respuestas inesperadas.
+
+Resultado comprobado
+Se realizó validación estática de JavaScript y JSON. La ejecución funcional
+no pudo realizarse en el entorno de preparación: falló la resolución DNS de
+los sitios de prueba y del registro npm. No se generaron capturas, respuestas
+HTTP ni resultados JUnit reales en este paquete inicial.
+
+Conclusión
+El código cubre los requisitos seleccionados a nivel de diseño e implementación.
+La aceptación definitiva depende de ejecutar npm test en un entorno conectado,
+revisar las aserciones y actualizar estas conclusiones con evidencia observada.
+No se afirma que las pruebas hayan pasado ni que no existan defectos.
+
+Registro a completar después de ejecutar (con datos reales):
+Fecha y entorno:
+Resultado E2E:
+Resultado API:
+Defectos/incidencias observados:
+Referencias a evidencias:

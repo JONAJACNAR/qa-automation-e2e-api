@@ -1,0 +1,16 @@
+{
+  "name": "qa-automation-e2e-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prueba técnica QA: SauceDemo E2E y Swagger Petstore API",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "pretest": "node scripts/prepare.cjs",
+    "test": "cypress run --browser electron",
+    "test:e2e": "cypress run --browser electron --spec cypress/e2e/compra.cy.js --config trashAssetsBeforeRuns=false",
+    "test:api": "cypress run --browser electron --spec cypress/e2e/usuarios.cy.js --config trashAssetsBeforeRuns=false",
+    "open": "cypress open"
+  },
+  "devDependencies": { "cypress": "15.8.1" }
+}
